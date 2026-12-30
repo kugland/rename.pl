@@ -1,3 +1,6 @@
+> **This project has moved to [kugland/rpl](https://github.com/kugland/rpl).** The tool is now called
+> `rpl`, and all development happens there. This repository is no longer maintained.
+
 rename.pl(1) -- rename files using Perl expressions
 ===================================================
 
